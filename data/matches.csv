@@ -1,0 +1,261 @@
+match_id,team_a,team_b,score_a,wkts_a,score_b,wkts_b,winner
+0,Sri Lanka,West Indies,251,10,159,10,Sri Lanka
+1,West Indies,Australia,232,10,233,8,Australia
+2,England,Australia,176,10,178,7,Australia
+3,India,Sri Lanka,93,10,95,8,Sri Lanka
+4,South Africa,Australia,207,10,180,10,South Africa
+5,Pakistan,South Africa,231,10,232,9,South Africa
+6,Australia,India,142,10,147,4,India
+7,West Indies,England,275,10,148,10,West Indies
+8,South Africa,India,201,10,182,10,South Africa
+9,South Africa,Australia,259,10,260,9,Australia
+10,New Zealand,Pakistan,126,10,127,4,Pakistan
+11,New Zealand,India,193,10,194,7,India
+12,New Zealand,Sri Lanka,205,10,208,8,Sri Lanka
+13,India,Australia,281,10,240,10,India
+14,West Indies,India,168,10,169,7,India
+15,South Africa,Pakistan,358,10,168,10,South Africa
+16,South Africa,West Indies,213,10,217,5,West Indies
+17,India,New Zealand,207,10,209,6,New Zealand
+18,England,West Indies,76,10,77,2,West Indies
+19,West Indies,England,124,10,127,7,England
+20,South Africa,India,228,10,231,7,India
+21,New Zealand,Pakistan,149,10,153,4,Pakistan
+22,Sri Lanka,India,198,10,110,10,Sri Lanka
+23,India,Pakistan,132,10,133,7,Pakistan
+24,Sri Lanka,India,257,10,157,10,Sri Lanka
+25,South Africa,Sri Lanka,194,10,167,10,South Africa
+26,West Indies,New Zealand,178,10,179,8,New Zealand
+27,South Africa,India,160,10,162,8,India
+28,New Zealand,West Indies,228,10,187,10,New Zealand
+29,England,West Indies,211,10,128,10,England
+30,New Zealand,Australia,163,10,166,4,Australia
+31,India,Sri Lanka,175,10,176,8,Sri Lanka
+32,West Indies,Australia,113,10,114,5,Australia
+33,West Indies,England,202,10,204,7,England
+34,New Zealand,England,189,10,184,10,New Zealand
+35,West Indies,New Zealand,219,10,222,6,New Zealand
+36,New Zealand,Pakistan,265,10,260,10,New Zealand
+37,Sri Lanka,South Africa,231,10,139,10,Sri Lanka
+38,South Africa,New Zealand,131,10,136,7,New Zealand
+39,West Indies,Sri Lanka,155,10,156,7,Sri Lanka
+40,South Africa,West Indies,185,10,161,10,South Africa
+41,India,Pakistan,276,10,263,10,India
+42,Australia,India,82,10,83,4,India
+43,Australia,Sri Lanka,442,7,287,10,Australia
+44,India,South Africa,234,10,238,3,South Africa
+45,Sri Lanka,India,169,10,126,10,Sri Lanka
+46,South Africa,West Indies,74,10,75,5,West Indies
+47,Pakistan,England,72,10,75,5,England
+48,South Africa,India,165,10,112,10,South Africa
+49,England,Australia,212,10,214,7,Australia
+50,West Indies,Pakistan,215,10,123,10,West Indies
+51,Sri Lanka,Pakistan,81,10,82,3,Pakistan
+52,West Indies,India,183,10,184,2,India
+53,India,England,188,10,101,10,India
+54,New Zealand,South Africa,217,10,218,8,South Africa
+55,New Zealand,Australia,82,10,83,0,Australia
+56,South Africa,Pakistan,155,10,157,7,Pakistan
+57,West Indies,Pakistan,290,10,280,10,West Indies
+58,Sri Lanka,New Zealand,215,10,219,6,New Zealand
+59,South Africa,New Zealand,97,10,101,8,New Zealand
+60,South Africa,Australia,273,10,107,10,South Africa
+61,Australia,South Africa,136,10,138,4,South Africa
+62,West Indies,Australia,231,10,174,10,West Indies
+63,South Africa,Sri Lanka,145,10,100,10,South Africa
+64,Australia,West Indies,152,10,153,5,West Indies
+65,India,Australia,188,10,163,10,India
+66,England,West Indies,150,10,155,5,West Indies
+67,Sri Lanka,New Zealand,263,10,184,10,Sri Lanka
+68,England,Pakistan,175,10,176,3,Pakistan
+69,Australia,England,398,10,240,10,Australia
+70,Australia,New Zealand,270,10,255,10,Australia
+71,England,Pakistan,157,10,159,6,Pakistan
+72,Sri Lanka,Australia,190,10,163,10,Sri Lanka
+73,Sri Lanka,Pakistan,182,10,169,10,Sri Lanka
+74,West Indies,South Africa,177,10,180,6,South Africa
+75,Pakistan,South Africa,143,10,147,5,South Africa
+76,New Zealand,India,259,10,175,10,New Zealand
+77,Pakistan,Australia,107,10,108,9,Australia
+78,West Indies,England,184,10,115,10,West Indies
+79,South Africa,Sri Lanka,245,10,246,8,Sri Lanka
+80,Australia,Sri Lanka,199,10,200,6,Sri Lanka
+81,Australia,South Africa,176,10,116,10,Australia
+82,West Indies,India,221,10,222,8,India
+83,South Africa,Sri Lanka,167,10,126,10,South Africa
+84,South Africa,West Indies,239,10,190,10,South Africa
+85,England,India,269,10,196,10,England
+86,England,Australia,105,10,107,2,Australia
+87,Pakistan,West Indies,98,10,102,3,West Indies
+88,Australia,India,247,10,248,7,India
+89,England,Sri Lanka,243,10,207,10,England
+90,Pakistan,South Africa,138,10,140,9,South Africa
+91,New Zealand,West Indies,100,10,101,2,West Indies
+92,West Indies,India,178,10,179,7,India
+93,New Zealand,Australia,92,10,93,4,Australia
+94,India,Sri Lanka,187,10,189,9,Sri Lanka
+95,West Indies,England,248,10,211,10,West Indies
+96,India,Australia,266,10,185,10,India
+97,Australia,South Africa,139,10,140,5,South Africa
+98,England,Pakistan,115,10,92,10,England
+99,West Indies,Sri Lanka,186,10,192,5,Sri Lanka
+100,India,New Zealand,133,10,126,10,India
+101,Sri Lanka,Pakistan,348,10,210,10,Sri Lanka
+102,New Zealand,South Africa,203,10,90,10,New Zealand
+103,New Zealand,Sri Lanka,317,10,209,10,New Zealand
+104,England,New Zealand,188,10,193,4,New Zealand
+105,England,India,149,10,150,4,India
+106,Pakistan,Sri Lanka,68,10,69,2,Sri Lanka
+107,New Zealand,Sri Lanka,266,10,206,10,New Zealand
+108,South Africa,England,236,10,206,10,South Africa
+109,South Africa,Pakistan,140,10,142,3,Pakistan
+110,England,New Zealand,250,10,203,10,England
+111,India,South Africa,256,10,226,10,India
+112,Australia,Sri Lanka,98,10,84,10,Australia
+113,West Indies,New Zealand,89,10,92,5,New Zealand
+114,India,Sri Lanka,272,10,243,10,India
+115,Sri Lanka,Australia,233,10,236,8,Australia
+116,Sri Lanka,Pakistan,188,10,115,10,Sri Lanka
+117,New Zealand,Australia,308,10,209,10,New Zealand
+118,Sri Lanka,India,107,10,108,4,India
+119,West Indies,Australia,139,10,68,10,West Indies
+120,England,West Indies,259,10,261,8,West Indies
+121,Pakistan,New Zealand,124,10,125,7,New Zealand
+122,South Africa,Australia,156,10,82,10,South Africa
+123,South Africa,Pakistan,87,10,88,4,Pakistan
+124,England,Sri Lanka,128,10,131,6,Sri Lanka
+125,Sri Lanka,India,161,10,162,4,India
+126,Sri Lanka,India,241,10,242,7,India
+127,Australia,Sri Lanka,178,10,179,6,Sri Lanka
+128,New Zealand,Pakistan,234,10,236,5,Pakistan
+129,West Indies,South Africa,232,10,149,10,West Indies
+130,India,Pakistan,113,10,114,6,Pakistan
+131,England,Sri Lanka,154,10,155,4,Sri Lanka
+132,South Africa,Pakistan,208,10,212,4,Pakistan
+133,Sri Lanka,India,172,10,174,4,India
+134,New Zealand,South Africa,110,10,111,1,South Africa
+135,Sri Lanka,New Zealand,275,10,106,10,Sri Lanka
+136,Australia,India,154,10,110,10,Australia
+137,Australia,South Africa,140,10,142,5,South Africa
+138,South Africa,India,191,10,192,6,India
+139,Australia,India,103,10,106,5,India
+140,Pakistan,Sri Lanka,141,10,144,8,Sri Lanka
+141,Sri Lanka,Pakistan,127,10,131,7,Pakistan
+142,Sri Lanka,Pakistan,197,10,177,10,Sri Lanka
+143,West Indies,Sri Lanka,180,10,182,3,Sri Lanka
+144,Australia,West Indies,194,10,197,8,West Indies
+145,West Indies,South Africa,197,10,198,9,South Africa
+146,India,Pakistan,278,10,196,10,India
+147,India,England,306,10,144,10,India
+148,West Indies,England,254,10,119,10,West Indies
+149,England,Pakistan,157,10,158,5,Pakistan
+150,India,England,140,10,141,7,England
+151,Australia,Pakistan,93,10,94,8,Pakistan
+152,Sri Lanka,India,143,10,148,4,India
+153,Sri Lanka,South Africa,134,10,135,3,South Africa
+154,West Indies,South Africa,230,10,226,10,West Indies
+155,West Indies,Sri Lanka,157,10,134,10,West Indies
+156,New Zealand,England,188,10,178,10,New Zealand
+157,England,India,153,10,154,2,India
+158,England,Pakistan,308,10,280,10,England
+159,India,Sri Lanka,209,10,142,10,India
+160,South Africa,India,141,10,142,7,India
+161,Pakistan,West Indies,229,10,231,9,West Indies
+162,India,England,150,10,151,5,England
+163,Australia,South Africa,328,10,332,6,South Africa
+164,Pakistan,South Africa,330,10,333,9,South Africa
+165,Sri Lanka,India,203,10,59,10,Sri Lanka
+166,England,South Africa,225,10,229,5,South Africa
+167,Pakistan,West Indies,145,10,59,10,Pakistan
+168,England,New Zealand,32,10,33,1,New Zealand
+169,New Zealand,Pakistan,213,10,214,6,Pakistan
+170,New Zealand,Sri Lanka,89,10,90,5,Sri Lanka
+171,India,Pakistan,228,10,66,10,India
+172,Sri Lanka,Australia,200,10,151,10,Sri Lanka
+173,Sri Lanka,India,125,10,128,6,India
+174,Pakistan,Sri Lanka,125,10,126,5,Sri Lanka
+175,India,England,161,10,162,7,England
+176,West Indies,Pakistan,286,10,154,10,West Indies
+177,England,Sri Lanka,234,10,92,10,England
+178,Australia,India,178,10,81,10,Australia
+179,Pakistan,West Indies,168,10,171,6,West Indies
+180,England,South Africa,170,10,171,3,South Africa
+181,Pakistan,Australia,114,10,118,6,Australia
+182,West Indies,England,179,10,180,7,England
+183,West Indies,Australia,138,10,139,3,Australia
+184,England,Sri Lanka,270,10,233,10,England
+185,India,South Africa,166,10,143,10,India
+186,South Africa,England,255,10,94,10,South Africa
+187,India,Pakistan,106,10,107,7,Pakistan
+188,England,New Zealand,200,10,147,10,England
+189,West Indies,Sri Lanka,182,10,186,6,Sri Lanka
+190,Australia,Pakistan,252,10,209,10,Australia
+191,South Africa,India,305,10,265,10,South Africa
+192,Pakistan,South Africa,345,10,158,10,Pakistan
+193,India,West Indies,264,10,268,4,West Indies
+194,West Indies,England,129,10,133,6,England
+195,India,Sri Lanka,242,10,248,8,Sri Lanka
+196,India,New Zealand,169,10,93,10,India
+197,Pakistan,Sri Lanka,226,10,209,10,Pakistan
+198,England,India,114,10,116,2,India
+199,South Africa,New Zealand,300,10,251,10,South Africa
+200,Sri Lanka,India,183,10,113,10,Sri Lanka
+201,West Indies,England,157,10,158,4,England
+202,Australia,India,149,10,151,9,India
+203,Pakistan,West Indies,192,10,193,4,West Indies
+204,Australia,England,124,10,125,5,England
+205,Pakistan,South Africa,287,10,144,10,Pakistan
+206,Pakistan,West Indies,152,10,154,7,West Indies
+207,Australia,New Zealand,264,10,219,10,Australia
+208,England,Pakistan,163,10,166,5,Pakistan
+209,West Indies,India,41,10,42,3,India
+210,England,West Indies,163,10,164,5,West Indies
+211,Pakistan,Sri Lanka,292,10,244,10,Pakistan
+212,New Zealand,Pakistan,182,10,184,9,Pakistan
+213,England,New Zealand,55,10,57,1,New Zealand
+214,Sri Lanka,South Africa,117,10,118,2,South Africa
+215,Pakistan,South Africa,400,10,185,10,Pakistan
+216,Sri Lanka,South Africa,302,10,196,10,Sri Lanka
+217,India,England,150,10,156,7,England
+218,India,Australia,227,10,228,9,Australia
+219,Australia,India,187,10,188,4,India
+220,India,Australia,176,10,143,10,India
+221,New Zealand,Sri Lanka,203,10,138,10,New Zealand
+222,New Zealand,South Africa,179,10,180,7,South Africa
+223,Sri Lanka,Pakistan,281,10,144,10,Sri Lanka
+224,Sri Lanka,Australia,241,10,115,10,Sri Lanka
+225,Australia,Sri Lanka,183,10,185,5,Sri Lanka
+226,West Indies,Pakistan,138,10,139,6,Pakistan
+227,England,Australia,279,10,143,10,England
+228,Sri Lanka,West Indies,240,10,210,10,Sri Lanka
+229,India,Australia,158,10,162,2,Australia
+230,England,West Indies,282,10,284,6,West Indies
+231,Australia,England,137,10,140,4,England
+232,Sri Lanka,Pakistan,185,10,188,4,Pakistan
+233,South Africa,New Zealand,93,10,94,4,New Zealand
+234,Pakistan,West Indies,145,10,88,10,Pakistan
+235,England,South Africa,70,10,73,4,South Africa
+236,New Zealand,Sri Lanka,118,10,119,5,Sri Lanka
+237,Pakistan,South Africa,164,10,129,10,Pakistan
+238,Pakistan,Australia,354,10,142,10,Pakistan
+239,India,Sri Lanka,118,10,119,8,Sri Lanka
+240,Sri Lanka,Australia,127,10,118,10,Sri Lanka
+241,England,South Africa,134,10,135,9,South Africa
+242,West Indies,South Africa,167,10,168,8,South Africa
+243,India,Sri Lanka,117,10,118,6,Sri Lanka
+244,Australia,South Africa,250,10,173,10,Australia
+245,South Africa,Sri Lanka,187,10,148,10,South Africa
+246,New Zealand,Sri Lanka,158,10,159,6,Sri Lanka
+247,New Zealand,Australia,181,10,145,10,New Zealand
+248,England,New Zealand,115,10,120,3,New Zealand
+249,India,Australia,230,10,231,6,Australia
+250,South Africa,West Indies,164,10,166,4,West Indies
+251,England,Australia,199,10,187,10,England
+252,Australia,South Africa,77,10,81,4,South Africa
+253,Australia,England,172,10,173,6,England
+254,Australia,West Indies,233,10,234,9,West Indies
+255,Australia,West Indies,249,10,105,10,Australia
+256,New Zealand,South Africa,216,10,217,7,South Africa
+257,England,India,149,10,150,8,India
+258,Sri Lanka,Pakistan,140,10,143,5,Pakistan
+259,Pakistan,South Africa,164,10,102,10,Pakistan
